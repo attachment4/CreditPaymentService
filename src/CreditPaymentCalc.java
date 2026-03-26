@@ -4,9 +4,9 @@ public class CreditPaymentCalc {
         int months = years * 12;
         double mothlyPayment = amount * (
                 (monthlyRate * Math.pow(1 + monthlyRate, months)) /
-                (Math.pow(1 + monthlyRate, months) - 1)
-                );
+                        (Math.pow(1 + monthlyRate, months) - 1)
+        );
 
-    return (int) mothlyPayment;
+        return (int) mothlyPayment;
     }
 }

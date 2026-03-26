@@ -1,8 +1,8 @@
 public class Main {
     public static void main(String[] args) {
-    CreditPaymentCalc service = new CreditPaymentCalc();
-    int amount = 1_000_000;
-    double annualRate = 9.99;
+        CreditPaymentCalc service = new CreditPaymentCalc();
+        int amount = 1_000_000;
+        double annualRate = 9.99;
 
         System.out.println();
         System.out.println("1 year:");
